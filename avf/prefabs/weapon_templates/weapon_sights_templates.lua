@@ -1,5 +1,3 @@
-
-
 function test_sight() 
 	DebugWatch("calling test site function")
 

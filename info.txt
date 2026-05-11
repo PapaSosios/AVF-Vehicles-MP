@@ -1,4 +1,6 @@
-name = AVF Vehicles
-author = elboydo
-description = A selection of vehicles from the AVF mod, specially curated and synced to the in game spawning mechanic! Many updated with new features, aesthetics and mechanics unique to the AVF mod. [noupload]
+version = 2
+
+name = AVF Vehicles MP
+author = elboydo (MP port by PapaSosios)
+description = A selection of vehicles from the AVF mod, specially curated and synced to the in game spawning mechanic! Multiplayer-enabled version. Many updated with new features, aesthetics and mechanics unique to the AVF mod. Requires AVF Framework MP.
 tags = Gameplay, Asset
